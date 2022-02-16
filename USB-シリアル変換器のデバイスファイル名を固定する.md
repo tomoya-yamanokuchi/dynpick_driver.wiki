@@ -1,0 +1,1 @@
+https://smdn.jp/electronics/udev_create_persistent_usb_device_symlink/
